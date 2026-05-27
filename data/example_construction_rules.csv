@@ -1,0 +1,15 @@
+OUTPUT_PORTFOLIO,RULE_TYPE,EFFECTIVE_PERIOD,REBALANCE_FREQUENCY,SOURCE_PORTFOLIO,WEIGHT,APPLY_FROM,APPLY_TO,COMMENT
+Fund_A,identity,2026-01-02,,Fund_A,1.0,,,Default pass-through identity mapping
+Fund_A_Benchmark_Daily,scheduled_rebalance,2026-01-02,daily,Equity_Index,0.6,,,"Initial target, daily rebalance"
+Fund_A_Benchmark_Daily,scheduled_rebalance,2026-01-02,daily,Bond_Index,0.35,,,"Initial target, daily rebalance"
+Fund_A_Benchmark_Daily,scheduled_rebalance,2026-01-02,daily,Cash_Index,0.05,,,"Initial target, daily rebalance"
+Fund_A_Benchmark_Weekly,scheduled_rebalance,2026-01-02,weekly,Equity_Index,0.6,,,"Initial target, weekly rebalance"
+Fund_A_Benchmark_Weekly,scheduled_rebalance,2026-01-02,weekly,Bond_Index,0.35,,,"Initial target, weekly rebalance"
+Fund_A_Benchmark_Weekly,scheduled_rebalance,2026-01-02,weekly,Cash_Index,0.05,,,"Initial target, weekly rebalance"
+Fund_A_Benchmark_Monthly,scheduled_rebalance,2026-01-02,monthly,Equity_Index,0.6,,,"Initial target, monthly rebalance"
+Fund_A_Benchmark_Monthly,scheduled_rebalance,2026-01-02,monthly,Bond_Index,0.35,,,"Initial target, monthly rebalance"
+Fund_A_Benchmark_Monthly,scheduled_rebalance,2026-01-02,monthly,Cash_Index,0.05,,,"Initial target, monthly rebalance"
+Fund_A_Benchmark_Drift,manual_target,2026-01-02,,Equity_Index,0.6,,,Initial target; drift thereafter
+Fund_A_Benchmark_Drift,manual_target,2026-01-02,,Bond_Index,0.4,,,Initial target; drift thereafter
+Fund_A_Benchmark_Drift,manual_target,2026-07-01,,Equity_Index,0.55,,,Manual target change from July 2026
+Fund_A_Benchmark_Drift,manual_target,2026-07-01,,Bond_Index,0.45,,,Manual target change from July 2026
